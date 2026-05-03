@@ -1,0 +1,6 @@
+name: humanize-prose
+display_name: "Humanize Prose"
+description: "Rewrites stiff, robotic, or overly formal text to sound more natural and conversational while preserving meaning."
+version: 0.0.1
+skills:
+  - .apm/skills/humanize-prose
